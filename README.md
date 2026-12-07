@@ -55,5 +55,12 @@
 
 ###
 
+<br clear="both">
+<br>
+<br>
 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Y4M32BZNCC)
+<div align="center">
+  <a href="https://ko-fi.com/Y4M32BZNCC">
+    <img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Ko-fi" />
+  </a>
+</div>
